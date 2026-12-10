@@ -86,6 +86,10 @@ Write the name as "Keepraw" in running text.
 
 ![Examples of incorrect use](docs/misuse.svg)
 
+## Web design system
+
+Keepraw web projects share a light and dark theme, Chinese typography and CSS for 14 common interface components. The guide includes HTML and React examples. Open the gallery in a browser to try the components locally. [Integration guide](design-system/README.md) · [Component gallery](design-system/gallery.html)
+
 ## Files
 
 ```
@@ -93,8 +97,9 @@ logo/svg/    vector masters
 logo/png/    raster exports (icons at 16, 32, 48, 180, 192 and 512 px)
 favicon/     favicon.ico (16, 32, 48), favicon.svg, apple-touch-icon.png
 docs/        figures used on this page
+design-system/  shared web styles, design guidance and an interactive gallery
 products/    product-specific marks and assets (see below)
-scripts/     build.py regenerates everything above
+scripts/     build.py regenerates the logo, favicon and brand artwork
 ```
 
 ## Products
@@ -113,7 +118,7 @@ For a website:
 
 ## Rebuilding
 
-Every file is generated from the geometry and colours at the top of `scripts/build.py`. Change them there, not in the output files.
+The logo, favicon and brand artwork are generated from the geometry and colours at the top of `scripts/build.py`. Edit those definitions when rebuilding the artwork.
 
 ```sh
 pip install fonttools brotli
