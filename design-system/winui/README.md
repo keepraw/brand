@@ -1,6 +1,6 @@
 # Keepraw WinUI 3 设计规范
 
-Windows 桌面项目与网页版共用界面底色、墨色主要操作、五组状态色和中文排版。纸白 Paper 是品牌色，用于标志和主色上的文字；浅色界面底色为中性灰 `#f3f4f6`。打开组件画廊，右上角「外观」可切换浅色、深色或跟随系统。画廊使用本机字体。[网页版规范](../README.md) · [示例项目](gallery/Keepraw.Gallery.csproj)
+Windows 桌面项目与网页版共用界面底色、五组状态色和中文排版。主按钮和开关的「开」在浅色、深色下都用中灰 `#4a4e47`、文字 `#f5f4ef`，与网页版不同；链接、选中文字和进度仍用 `KrPrimary`。纸白 Paper 是品牌色，用于标志和主色上的文字；浅色界面底色为中性灰 `#f3f4f6`。打开组件画廊，右上角「外观」可切换浅色、深色或跟随系统。画廊使用本机字体。[网页版规范](../README.md) · [示例项目](gallery/Keepraw.Gallery.csproj)
 
 ## 接入项目
 
@@ -81,6 +81,7 @@ Windows 桌面项目与网页版共用界面底色、墨色主要操作、五组
 | `--kr-motion-exit` | `KrMotionExit` |
 | `--kr-color-primary` | `KrPrimary` |
 | `--kr-color-on-primary` | `KrOnPrimary` |
+| 无，WinUI 专用 | `KrPrimaryFill`、`KrOnPrimaryFill`：主按钮和开关「开」的底色与文字，另有 `KrPrimaryFillHoverBrush`、`KrPrimaryFillPressedBrush` |
 | `--kr-color-surface` | `KrSurface` |
 | `--kr-color-on-surface` | `KrOnSurface` |
 | `--kr-color-surface-elevated` | `KrSurfaceElevated` |
@@ -110,9 +111,9 @@ Windows 桌面项目与网页版共用界面底色、墨色主要操作、五组
 | 网页组件 | WinUI 用法与范围 |
 | --- | --- |
 | `.kr-ui`、标题、说明、数字、等宽 | 根元素用 `KrSurfaceBrush`，文字用上表各 `Style`。指标样式使用等宽数字。 |
-| `.kr-button`、`.kr-actions` | `Button`、`KrPrimaryButtonStyle`、`KrDangerButtonStyle`、`KrCompactButtonStyle`。主要和危险按钮的悬停不透明度为 90%。按钮组用布局面板。网页版的文字按钮、32px 图标按钮未做专用样式。 |
-| `.kr-field`、`.kr-label`、`.kr-input` | `TextBox`、`PasswordBox`、`NumberBox`、`AutoSuggestBox`，多行用 `AcceptsReturn`。控件旁用 `KrLabelStyle` 和 `KrCaptionStyle` 标记名称与说明，辅助技术可读 `AutomationProperties.Name`、`HelpText`。 |
-| `.kr-select` | `ComboBox` 和 `ComboBoxItem`。标准高度 36。网页版的紧凑下拉框未做专用样式。 |
+| `.kr-button`、`.kr-actions` | `Button`、`KrPrimaryButtonStyle`、`KrDangerButtonStyle`、`KrCompactButtonStyle`。主要和危险按钮的悬停不透明度为 90%，危险按钮按下时同为 90%。按钮组用布局面板。无边框的工具栏按钮用 `KrToolbarButtonStyle`，32px 图标按钮用 `KrToolbarIconButtonStyle`，行内次要文字按钮用 `KrRowTextButtonStyle`，等宽分段筛选用 `KrSegmentButtonStyle`。 |
+| `.kr-field`、`.kr-label`、`.kr-input` | `TextBox`、`PasswordBox`、`NumberBox`、`AutoSuggestBox`，多行用 `AcceptsReturn`。无边框输入见下方「平铺行与无边框输入」。控件旁用 `KrLabelStyle` 和 `KrCaptionStyle` 标记名称与说明，辅助技术可读 `AutomationProperties.Name`、`HelpText`。 |
+| `.kr-select` | `ComboBox` 和 `ComboBoxItem`。标准高度 36，悬停时底色与输入框相同。网页版的紧凑下拉框未做专用样式。 |
 | `.kr-nav` | `NavigationView` 左侧导航，顶部页签用 `TabView`。选中标记沿用 Windows 控件的形状。 |
 | `.kr-table`、`.kr-table-wrap` | 画廊用单选 `ListView` 展示记录、选中行和标记。跨列表头、排序、紧凑表格和横向滚动表格未做。 |
 | `.kr-pagination` | 可用 `KrCompactButtonStyle` 组合翻页按钮，记录范围与翻页逻辑由业务页面提供。未做分页控件。 |
@@ -124,6 +125,27 @@ Windows 桌面项目与网页版共用界面底色、墨色主要操作、五组
 | `.kr-empty` | `StackPanel` 配 `KrEmptyStateStyle`，将原因和恢复操作居中排列。 |
 | `.kr-loading`、忙碌按钮 | `ProgressRing` 配状态文字，确定进度用 `ProgressBar`。按钮内的忙碌状态由调用方设置。 |
 | `.kr-validation` | 可用 `KrErrorBrush` 和 `KrCaptionStyle` 显示错误。未做自动校验、错误边线切换和焦点转移。 |
+
+### 平铺行与无边框输入
+
+设置页、写信页这类页面不套卡片：每项一行，行下一条分隔线。行用 `Grid` 配 `KrFlushRowStyle`（最小高度 40）或 `KrSettingsRowStyle`（最小高度 48，带上下内边距）；分组标题用 `Border` 配 `KrGroupHeaderStyle`，里面放 `KrCaptionStyle` 的文字；说明文字用 `KrSecondaryTextStyle`；附件一类的小标签用 `Border` 配 `KrChipStyle`。
+
+行内的输入框去掉边框和底色时，把 `KeeprawFlushInput.xaml` 合并到这一块容器的 `Resources`，不要合并到 `Application.Resources`。它和 `KeeprawTheme.xaml` 一起复制，生成操作同为 `Page`。[无边框输入资源](KeeprawFlushInput.xaml)
+
+```xml
+<StackPanel>
+    <StackPanel.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="ms-appx:///Styles/KeeprawFlushInput.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </StackPanel.Resources>
+    <Grid Style="{StaticResource KrFlushRowStyle}">
+        <TextBox PlaceholderText="主题" />
+    </Grid>
+</StackPanel>
+```
 
 ### 标准控件读取的资源
 
