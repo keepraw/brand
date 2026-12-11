@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>组件画廊 · Keepraw</title>
+  <link rel="icon" href="../favicon/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="components.css">
+  <style>
+    .wrap { max-inline-size: 74rem; margin-inline: auto; padding-inline: clamp(16px, 4vw, 48px); }
+    .masthead { border-block-end: 1px solid var(--kr-color-border); }
+    .masthead .wrap, .identity, .appearance { display: flex; align-items: center; gap: var(--kr-space-3); }
+    .masthead .wrap { min-block-size: 72px; justify-content: space-between; }
+    .identity img { display: block; block-size: 36px; inline-size: auto; }
+    .identity span { border-inline-start: 1px solid var(--kr-color-border); padding-inline-start: var(--kr-space-3); }
+    .identity .logo-dark, [data-theme="dark"] .identity .logo-light { display: none; }
+    [data-theme="dark"] .identity .logo-dark { display: block; }
+    .appearance .kr-select { inline-size: auto; }
+    main.wrap { padding-block: var(--kr-space-8) var(--kr-space-12); }
+    .contents { margin-block-start: var(--kr-space-4); border-block-end: 1px solid var(--kr-color-border); }
+    .section { margin-block-start: var(--kr-space-8); scroll-margin-block-start: var(--kr-space-4); }
+    .section > h2 { margin-block-end: var(--kr-space-4); }
+    .palette { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--kr-space-3); }
+    .swatch {
+      display: grid;
+      align-content: space-between;
+      gap: var(--kr-space-4);
+      min-block-size: 96px;
+      padding: var(--kr-space-4);
+      border: 1px solid var(--kr-color-border);
+      border-radius: var(--kr-radius-md);
+    }
+    .swatch code { font: 400 var(--kr-type-mono) var(--kr-font-mono); }
+    .ink { background: var(--kr-brand-ink); color: var(--kr-brand-paper); }
+    .paper, .ember { background: var(--kr-brand-paper); color: var(--kr-brand-ink); }
+    .ember { grid-template-columns: 1fr auto; }
+    .ember img { grid-row: span 2; align-self: center; inline-size: 48px; block-size: 48px; }
+    .tones { margin-block: var(--kr-space-4) 0; }
+    .filters {
+      display: grid;
+      grid-template-columns: minmax(12rem, 1.3fr) minmax(10rem, 1fr) auto;
+      align-items: start;
+      gap: var(--kr-space-4);
+    }
+    .filters .kr-actions { padding-block-start: calc(1.125rem + var(--kr-space-1)); }
+    .preview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(16rem, 1fr);
+      gap: var(--kr-space-4);
+      align-items: start;
+    }
+    .records { min-inline-size: 0; }
+    .records .kr-table { min-inline-size: 29rem; }
+    .record-choice { display: inline-flex; align-items: center; gap: var(--kr-space-2); cursor: pointer; }
+    .record-choice input { margin: 0; }
+    .kr-detail { display: grid; align-content: start; gap: var(--kr-space-3); }
+    .kr-detail .kr-button { justify-self: start; }
+    .feedback { margin-block-start: var(--kr-space-4); }
+    .feedback summary { inline-size: fit-content; cursor: pointer; }
+    .feedback .kr-alert { margin-block-start: var(--kr-space-3); }
+    @media (max-width: 52rem) {
+      .preview { grid-template-columns: minmax(0, 1fr); }
+      .filters { grid-template-columns: 1fr 1fr; }
+      .filters .kr-actions { grid-column: 1 / -1; padding-block-start: 0; }
+    }
+    @media (max-width: 36rem) {
+      .palette, .filters { grid-template-columns: minmax(0, 1fr); }
+      .swatch { grid-template-columns: 1fr auto; align-items: center; min-block-size: 52px; }
+      .ember { grid-template-columns: 1fr auto auto; }
+      .ember img { grid-row: auto; inline-size: 28px; block-size: 28px; }
+      .identity span { display: none; }
+    }
+  </style>
+</head>
+<body class="kr-ui">
+  <header class="masthead">
+    <div class="wrap">
+      <div class="identity">
+        <img class="logo-light" src="../logo/svg/keepraw-lockup-light.svg" alt="Keepraw" width="410" height="128">
+        <img class="logo-dark" src="../logo/svg/keepraw-lockup-dark.svg" alt="Keepraw" width="410" height="128">
+        <span class="kr-label">Web 设计系统</span>
+      </div>
+      <label class="appearance kr-label">外观
+        <select id="theme" class="kr-select" data-size="compact">
+          <option value="light">浅色</option>
+          <option value="dark">深色</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="kr-page-title">组件画廊</h1>
+    <nav class="kr-nav contents" aria-label="本页目录">
+      <a href="#palette" aria-current="location">品牌与状态色</a>
+      <a href="#controls">表单与反馈</a>
+      <a href="#records">表格与详情</a>
+    </nav>
+
+    <section class="section" id="palette" aria-labelledby="palette-title">
+      <h2 class="kr-section-heading" id="palette-title">品牌与状态色</h2>
+      <div class="palette">
+        <div class="swatch ink"><strong>墨黑 Ink</strong><code>#20231f</code></div>
+        <div class="swatch paper"><strong>纸白 Paper</strong><code>#f5f4ef</code></div>
+        <div class="swatch ember">
+          <strong>火芯 Raw sienna</strong><img src="../logo/svg/keepraw-mark.svg" alt="" width="48" height="48">
+          <code>#c8553d</code>
+        </div>
+      </div>
+      <div class="kr-actions tones" aria-label="状态色示例" role="group">
+        <span class="kr-badge" data-tone="success">已核验</span>
+        <span class="kr-badge" data-tone="warning">存在差额</span>
+        <span class="kr-badge" data-tone="error">读取失败</span>
+        <span class="kr-badge" data-tone="info">核验中</span>
+        <span class="kr-badge" data-tone="pending">待复核</span>
+      </div>
+    </section>
+
+    <section class="section" id="controls" aria-labelledby="controls-title">
+      <h2 class="kr-section-heading" id="controls-title">表单与反馈</h2>
+      <form class="filters" id="filters" novalidate>
+        <div class="kr-field">
+          <label class="kr-label" for="reference">记录编号</label>
+          <input class="kr-input" id="reference" type="search" placeholder="例如 KR-001" pattern="KR-[0-9]{3}" aria-describedby="reference-hint">
+          <span class="kr-caption" id="reference-hint">留空可查看全部编号。</span>
+          <p class="kr-validation" id="reference-error" role="alert" hidden>请输入 KR- 加三位数字，例如 KR-001。</p>
+        </div>
+        <label class="kr-field"><span class="kr-label">复核状态</span>
+          <select class="kr-select" id="status-filter">
+            <option value="all">全部状态</option>
+            <option value="pending">待复核</option>
+            <option value="success">已核验</option>
+            <option value="warning">存在差额</option>
+            <option value="excluded">已排除</option>
+          </select>
+        </label>
+        <div class="kr-actions">
+          <button class="kr-button" type="submit" data-variant="primary">应用筛选</button>
+          <button class="kr-button" type="reset">重置筛选</button>
+        </div>
+      </form>
+      <details class="feedback">
+        <summary>加载与通知示例</summary>
+        <div class="kr-alert" data-tone="info"><span class="kr-loading" role="status">正在读取记录…</span></div>
+        <div class="kr-alert" data-tone="warning">有一条记录存在差额，请对照原始凭证核验。</div>
+      </details>
+    </section>
+
+    <section class="section" id="records" aria-labelledby="records-title">
+      <h2 class="kr-section-heading" id="records-title">表格与详情</h2>
+      <div class="preview">
+        <div class="records">
+          <div class="kr-table-wrap" role="region" aria-label="示例记录" tabindex="0">
+            <table class="kr-table" aria-label="复核记录">
+              <thead>
+                <tr>
+                  <th scope="col">记录编号</th>
+                  <th scope="col" class="kr-number">日期</th>
+                  <th scope="col" class="kr-number">原币金额</th>
+                  <th scope="col">状态</th>
+                </tr>
+              </thead>
+              <tbody id="entries">
+                <tr data-state="pending" data-evidence="KR-001,2026-12-08,CNY,268.00">
+                  <td><label class="record-choice"><input type="radio" name="record" value="KR-001" checked><code>KR-001</code></label></td>
+                  <td class="kr-number">2026-12-08</td><td class="kr-number">CNY 268.00</td><td><span class="kr-badge" data-tone="pending">待复核</span></td>
+                </tr>
+                <tr data-state="success" data-evidence='"KR-002",2026-12-09,HKD,1280.00'>
+                  <td><label class="record-choice"><input type="radio" name="record" value="KR-002"><code>KR-002</code></label></td>
+                  <td class="kr-number">2026-12-09</td><td class="kr-number">HKD 1,280.00</td><td><span class="kr-badge" data-tone="success">已核验</span></td>
+                </tr>
+                <tr data-state="warning" data-evidence="KR-003,2026-12-10,USD,42.50" hidden>
+                  <td><label class="record-choice"><input type="radio" name="record" value="KR-003"><code>KR-003</code></label></td>
+                  <td class="kr-number">2026-12-10</td><td class="kr-number">USD 42.50</td><td><span class="kr-badge" data-tone="warning">存在差额</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="kr-empty" id="empty" hidden>
+              <p>没有符合筛选条件的记录。</p><button class="kr-button" id="clear" type="button">清除筛选</button>
+            </div>
+          </div>
+          <nav class="kr-pagination" aria-label="记录分页">
+            <span id="count" role="status">第 1–2 条，共 3 条</span>
+            <div class="kr-actions">
+              <button class="kr-button" data-size="compact" type="button" id="previous" disabled>上一页</button>
+              <button class="kr-button" data-size="compact" type="button" id="next">下一页</button>
+            </div>
+          </nav>
+        </div>
+        <aside class="kr-detail" id="detail" aria-labelledby="detail-title">
+          <h3 class="kr-card-title" id="detail-title">原始凭证</h3>
+          <pre class="kr-evidence" id="evidence">KR-001,2026-12-08,CNY,268.00</pre>
+          <button class="kr-button" type="button" id="exclude">标记排除…</button>
+        </aside>
+      </div>
+      <p class="kr-caption">以上为示例记录，刷新页面可恢复初始状态。</p>
+    </section>
+  </main>
+
+  <dialog class="kr-dialog" id="confirmation" aria-labelledby="dialog-title" aria-describedby="dialog-message">
+    <form method="dialog">
+      <h2 class="kr-card-title" id="dialog-title">标记排除这条记录？</h2>
+      <p id="dialog-message">记录 <code id="dialog-reference"></code> 将标记为已排除，原始凭证会保留。</p>
+      <div class="kr-actions">
+        <button class="kr-button" value="cancel" autofocus>取消</button>
+        <button class="kr-button" value="confirm" data-variant="danger">标记排除</button>
+      </div>
+    </form>
+  </dialog>
+  <script>
+    const element = id => document.getElementById(id);
+    const theme = element('theme');
+    theme.addEventListener('change', () => { document.documentElement.dataset.theme = theme.value; });
+    document.documentElement.dataset.theme = theme.value;
+
+    function updateNavigation() {
+      const current = location.hash || '#palette';
+      for (const link of document.querySelectorAll('.contents a')) {
+        if (link.hash === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+    window.addEventListener('hashchange', updateNavigation);
+    updateNavigation();
+
+    const form = element('filters');
+    const reference = element('reference');
+    const dialog = element('confirmation');
+    const rows = Array.from(element('entries').rows);
+    const pageSize = 2;
+    let page = 0;
+    let appliedReference = '';
+    let appliedStatus = 'all';
+    let selectedRow;
+
+    function showDetail(row) {
+      selectedRow = row;
+      element('detail').hidden = !row;
+      if (!row) return;
+      row.querySelector('input').checked = true;
+      element('evidence').textContent = row.dataset.evidence;
+      element('exclude').disabled = row.dataset.state === 'excluded';
+    }
+
+    function renderPage(requestedPage) {
+      const matches = rows.filter(row => (!appliedReference || row.querySelector('input').value === appliedReference)
+        && (appliedStatus === 'all' || row.dataset.state === appliedStatus));
+      page = Math.max(0, Math.min(requestedPage, Math.ceil(matches.length / pageSize) - 1));
+      const start = page * pageSize;
+      const visible = matches.slice(start, start + pageSize);
+      for (const row of rows) row.hidden = !visible.includes(row);
+      element('empty').hidden = matches.length > 0;
+      element('count').textContent = matches.length ? `第 ${start + 1}–${start + visible.length} 条，共 ${matches.length} 条` : '共 0 条';
+      element('previous').disabled = page === 0;
+      element('next').disabled = start + pageSize >= matches.length;
+      showDetail(visible.includes(selectedRow) ? selectedRow : visible[0]);
+    }
+
+    function showValidation(invalid) {
+      element('reference-error').hidden = !invalid;
+      reference.setAttribute('aria-invalid', String(invalid));
+      reference.setAttribute('aria-describedby', invalid ? 'reference-error' : 'reference-hint');
+    }
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const invalid = !reference.validity.valid;
+      showValidation(invalid);
+      if (invalid) { reference.focus(); return; }
+      appliedReference = reference.value;
+      appliedStatus = element('status-filter').value;
+      renderPage(0);
+    });
+    reference.addEventListener('input', () => { if (reference.validity.valid) showValidation(false); });
+    form.addEventListener('reset', () => {
+      appliedReference = '';
+      appliedStatus = 'all';
+      showValidation(false);
+      renderPage(0);
+    });
+    element('clear').addEventListener('click', () => { form.reset(); reference.focus(); });
+    element('previous').addEventListener('click', () => renderPage(page - 1));
+    element('next').addEventListener('click', () => renderPage(page + 1));
+    element('entries').addEventListener('change', event => showDetail(event.target.closest('tr')));
+
+    element('exclude').addEventListener('click', () => {
+      element('dialog-reference').textContent = selectedRow.querySelector('input').value;
+      dialog.returnValue = '';
+      dialog.showModal();
+    });
+    dialog.addEventListener('close', () => {
+      if (dialog.returnValue !== 'confirm') return;
+      selectedRow.dataset.state = 'excluded';
+      const badge = selectedRow.querySelector('.kr-badge');
+      badge.removeAttribute('data-tone');
+      badge.textContent = '已排除';
+      renderPage(page);
+      (selectedRow?.querySelector('input') ?? element('clear')).focus();
+    });
+    renderPage(0);
+  </script>
+</body>
+</html>
