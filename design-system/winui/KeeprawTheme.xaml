@@ -12,21 +12,21 @@
             <SolidColorBrush x:Key="KrPrimaryBrush" Color="{StaticResource KrPrimaryColor}" />
             <Color x:Key="KrOnPrimaryColor">#f5f4ef</Color>
             <SolidColorBrush x:Key="KrOnPrimaryBrush" Color="{StaticResource KrOnPrimaryColor}" />
-            <Color x:Key="KrSurfaceColor">#f5f4ef</Color>
+            <Color x:Key="KrSurfaceColor">#f3f4f6</Color>
             <SolidColorBrush x:Key="KrSurfaceBrush" Color="{StaticResource KrSurfaceColor}" />
             <Color x:Key="KrOnSurfaceColor">#20231f</Color>
             <SolidColorBrush x:Key="KrOnSurfaceBrush" Color="{StaticResource KrOnSurfaceColor}" />
             <Color x:Key="KrSurfaceElevatedColor">#ffffff</Color>
             <SolidColorBrush x:Key="KrSurfaceElevatedBrush" Color="{StaticResource KrSurfaceElevatedColor}" />
-            <Color x:Key="KrSurfaceSecondaryColor">#ebe9e2</Color>
+            <Color x:Key="KrSurfaceSecondaryColor">#e7e9ec</Color>
             <SolidColorBrush x:Key="KrSurfaceSecondaryBrush" Color="{StaticResource KrSurfaceSecondaryColor}" />
             <Color x:Key="KrSurfaceInputColor">#ffffff</Color>
             <SolidColorBrush x:Key="KrSurfaceInputBrush" Color="{StaticResource KrSurfaceInputColor}" />
             <Color x:Key="KrTextSecondaryColor">#5c5f5a</Color>
             <SolidColorBrush x:Key="KrTextSecondaryBrush" Color="{StaticResource KrTextSecondaryColor}" />
-            <Color x:Key="KrBorderColor">#d8d6ce</Color>
+            <Color x:Key="KrBorderColor">#d3d6da</Color>
             <SolidColorBrush x:Key="KrBorderBrush" Color="{StaticResource KrBorderColor}" />
-            <Color x:Key="KrDividerColor">#e5e3dc</Color>
+            <Color x:Key="KrDividerColor">#e1e3e7</Color>
             <SolidColorBrush x:Key="KrDividerBrush" Color="{StaticResource KrDividerColor}" />
             <Color x:Key="KrControlBorderColor">#797c74</Color>
             <SolidColorBrush x:Key="KrControlBorderBrush" Color="{StaticResource KrControlBorderColor}" />
@@ -143,7 +143,7 @@
 
             <!-- 文本、密码、数字与搜索框 -->
             <StaticResource x:Key="TextControlBackground" ResourceKey="KrSurfaceInputBrush" />
-            <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="KrSurfaceSecondaryBrush" />
+            <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="TextControlBackgroundFocused" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="TextControlBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="TextControlBorderBrush" ResourceKey="KrControlBorderBrush" />
@@ -260,6 +260,13 @@
             <StaticResource x:Key="ListViewItemForeground" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ListViewItemForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="NavigationViewItemForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="NavigationViewItemForeground" ResourceKey="KrTextSecondaryBrush" />
+            <StaticResource x:Key="NavigationViewItemForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="NavigationViewItemForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForeground" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="CommandBarForeground" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="TabViewItemHeaderForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="TabViewItemHeaderForeground" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="NavigationViewContentBackground" ResourceKey="KrSurfaceBrush" />
@@ -444,7 +451,7 @@
 
             <!-- 文本、密码、数字与搜索框 -->
             <StaticResource x:Key="TextControlBackground" ResourceKey="KrSurfaceInputBrush" />
-            <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="KrSurfaceSecondaryBrush" />
+            <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="TextControlBackgroundFocused" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="TextControlBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="TextControlBorderBrush" ResourceKey="KrControlBorderBrush" />
@@ -561,6 +568,13 @@
             <StaticResource x:Key="ListViewItemForeground" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ListViewItemForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="NavigationViewItemForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="NavigationViewItemForeground" ResourceKey="KrTextSecondaryBrush" />
+            <StaticResource x:Key="NavigationViewItemForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="NavigationViewItemForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForeground" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="AppBarButtonForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
+            <StaticResource x:Key="CommandBarForeground" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="TabViewItemHeaderForegroundSelected" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="TabViewItemHeaderForeground" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="NavigationViewContentBackground" ResourceKey="KrSurfaceBrush" />
@@ -889,7 +903,7 @@
         <Setter Property="UseSystemFocusVisuals" Value="True" />
     </Style>
     <Style TargetType="ContentDialog" BasedOn="{StaticResource DefaultContentDialogStyle}">
-        <Setter Property="CornerRadius" Value="{StaticResource KrRadiusLg}" />
+        <Setter Property="CornerRadius" Value="{StaticResource KrRadiusMd}" />
         <Setter Property="PrimaryButtonStyle" Value="{StaticResource KrPrimaryButtonStyle}" />
         <Setter Property="SecondaryButtonStyle" Value="{StaticResource KrButtonStyle}" />
         <Setter Property="CloseButtonStyle" Value="{StaticResource KrButtonStyle}" />

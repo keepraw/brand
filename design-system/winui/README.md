@@ -1,6 +1,6 @@
 # Keepraw WinUI 3 设计规范
 
-Windows 桌面项目与网页版共用纸面底色、墨色主要操作、五组状态色和中文排版。打开组件画廊，右上角「外观」可切换浅色、深色或跟随系统。画廊使用本机字体。[网页版规范](../README.md) · [示例项目](gallery/Keepraw.Gallery.csproj)
+Windows 桌面项目与网页版共用界面底色、墨色主要操作、五组状态色和中文排版。纸白 Paper 是品牌色，用于标志和主色上的文字；浅色界面底色为中性灰 `#f3f4f6`。打开组件画廊，右上角「外观」可切换浅色、深色或跟随系统。画廊使用本机字体。[网页版规范](../README.md) · [示例项目](gallery/Keepraw.Gallery.csproj)
 
 ## 接入项目
 
@@ -118,7 +118,7 @@ Windows 桌面项目与网页版共用纸面底色、墨色主要操作、五组
 | `.kr-pagination` | 可用 `KrCompactButtonStyle` 组合翻页按钮，记录范围与翻页逻辑由业务页面提供。未做分页控件。 |
 | `.kr-badge` | 文本放进 `ContentControl.Content`。中性用 `KrBadgeStyle`，五种状态分别用 `KrSuccessBadgeStyle`、`KrWarningBadgeStyle`、`KrErrorBadgeStyle`、`KrInfoBadgeStyle`、`KrPendingBadgeStyle`。 |
 | `.kr-alert` | `InfoBar` 的 Informational、Success、Warning、Error 各用自己的文字和底色。待处理提示条未做。 |
-| `.kr-dialog` | `ContentDialog`，危险操作指定 `PrimaryButtonStyle="{StaticResource KrDangerButtonStyle}"`。WinUI 版弹窗圆角 12，网页版为 8。 |
+| `.kr-dialog` | `ContentDialog`，危险操作指定 `PrimaryButtonStyle="{StaticResource KrDangerButtonStyle}"`。弹窗圆角与网页版一致，为 8（`KrRadiusMd`）。 |
 | `.kr-detail` | `Border` 配 `KrCardStyle`，内边距 16，自行放入详情。网页详情的 20px 内边距、表格联动与窄屏重排由页面布局处理。 |
 | `.kr-evidence` | 只读原文用 `KrMonoStyle`。未做带独立滚动容器的凭证面板。 |
 | `.kr-empty` | `StackPanel` 配 `KrEmptyStateStyle`，将原因和恢复操作居中排列。 |
