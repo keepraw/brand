@@ -57,6 +57,12 @@
 
             <SolidColorBrush x:Key="KrPrimaryHoverBrush" Color="{StaticResource KrPrimaryColor}" Opacity="0.9" />
             <SolidColorBrush x:Key="KrPrimaryPressedBrush" Color="{StaticResource KrPrimaryColor}" Opacity="0.8" />
+            <Color x:Key="KrPrimaryFillColor">#4a4e47</Color>
+            <SolidColorBrush x:Key="KrPrimaryFillBrush" Color="{StaticResource KrPrimaryFillColor}" />
+            <SolidColorBrush x:Key="KrPrimaryFillHoverBrush" Color="{StaticResource KrPrimaryFillColor}" Opacity="0.9" />
+            <SolidColorBrush x:Key="KrPrimaryFillPressedBrush" Color="{StaticResource KrPrimaryFillColor}" Opacity="0.8" />
+            <Color x:Key="KrOnPrimaryFillColor">#f5f4ef</Color>
+            <SolidColorBrush x:Key="KrOnPrimaryFillBrush" Color="{StaticResource KrOnPrimaryFillColor}" />
             <StaticResource x:Key="SystemAccentColor" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorLight1" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorLight2" ResourceKey="KrPrimaryColor" />
@@ -128,17 +134,17 @@
             <StaticResource x:Key="ButtonForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ButtonForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonBackground" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonBackgroundPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="AccentButtonBackgroundPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="AccentButtonBackground" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonBackgroundPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="AccentButtonBackgroundPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="AccentButtonBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonForeground" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonForegroundPointerOver" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonForegroundPressed" ResourceKey="KrOnPrimaryBrush" />
+            <StaticResource x:Key="AccentButtonForeground" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonForegroundPointerOver" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonForegroundPressed" ResourceKey="KrOnPrimaryFillBrush" />
             <StaticResource x:Key="AccentButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrush" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrushPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrushPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrush" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrushPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrushPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="AccentButtonBorderBrushDisabled" ResourceKey="KrBorderBrush" />
 
             <!-- 文本、密码、数字与搜索框 -->
@@ -163,7 +169,7 @@
 
             <!-- 下拉框与弹出列表 -->
             <StaticResource x:Key="ComboBoxBackground" ResourceKey="KrSurfaceInputBrush" />
-            <StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="KrSurfaceSecondaryBrush" />
+            <StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="ComboBoxBackgroundPressed" ResourceKey="KrBorderBrush" />
             <StaticResource x:Key="ComboBoxBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="ComboBoxBorderBrush" ResourceKey="KrControlBorderBrush" />
@@ -191,13 +197,13 @@
             <StaticResource x:Key="ComboBoxItemBackgroundSelectedPressed" ResourceKey="KrSurfaceSecondaryBrush" />
 
             <!-- 复选框、单选与开关 -->
-            <StaticResource x:Key="ToggleSwitchFillOn" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchFillOnPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="ToggleSwitchFillOnPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOn" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOnPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOnPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="ToggleSwitchFillOnDisabled" ResourceKey="KrBorderBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOn" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOnPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOnPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOn" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOnPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOnPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="ToggleSwitchStrokeOnDisabled" ResourceKey="KrBorderBrush" />
             <StaticResource x:Key="RadioButtonOuterEllipseCheckedFill" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="RadioButtonOuterEllipseCheckedFillPointerOver" ResourceKey="KrPrimaryHoverBrush" />
@@ -223,9 +229,9 @@
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePointerOver" ResourceKey="KrPrimaryHoverBrush" />
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePressed" ResourceKey="KrPrimaryPressedBrush" />
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminateDisabled" ResourceKey="KrBorderBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOn" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOnPointerOver" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOnPressed" ResourceKey="KrOnPrimaryBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOn" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOnPointerOver" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOnPressed" ResourceKey="KrOnPrimaryFillBrush" />
             <StaticResource x:Key="ToggleSwitchKnobFillOnDisabled" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="RadioButtonCheckGlyphFill" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="RadioButtonCheckGlyphFillPointerOver" ResourceKey="KrOnPrimaryBrush" />
@@ -364,6 +370,12 @@
 
             <SolidColorBrush x:Key="KrPrimaryHoverBrush" Color="{StaticResource KrPrimaryColor}" Opacity="0.9" />
             <SolidColorBrush x:Key="KrPrimaryPressedBrush" Color="{StaticResource KrPrimaryColor}" Opacity="0.8" />
+            <Color x:Key="KrPrimaryFillColor">#4a4e47</Color>
+            <SolidColorBrush x:Key="KrPrimaryFillBrush" Color="{StaticResource KrPrimaryFillColor}" />
+            <SolidColorBrush x:Key="KrPrimaryFillHoverBrush" Color="{StaticResource KrPrimaryFillColor}" Opacity="0.9" />
+            <SolidColorBrush x:Key="KrPrimaryFillPressedBrush" Color="{StaticResource KrPrimaryFillColor}" Opacity="0.8" />
+            <Color x:Key="KrOnPrimaryFillColor">#f5f4ef</Color>
+            <SolidColorBrush x:Key="KrOnPrimaryFillBrush" Color="{StaticResource KrOnPrimaryFillColor}" />
             <StaticResource x:Key="SystemAccentColor" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorLight1" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorLight2" ResourceKey="KrPrimaryColor" />
@@ -436,17 +448,17 @@
             <StaticResource x:Key="ButtonForegroundPointerOver" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ButtonForegroundPressed" ResourceKey="KrOnSurfaceBrush" />
             <StaticResource x:Key="ButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonBackground" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonBackgroundPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="AccentButtonBackgroundPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="AccentButtonBackground" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonBackgroundPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="AccentButtonBackgroundPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="AccentButtonBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonForeground" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonForegroundPointerOver" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonForegroundPressed" ResourceKey="KrOnPrimaryBrush" />
+            <StaticResource x:Key="AccentButtonForeground" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonForegroundPointerOver" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonForegroundPressed" ResourceKey="KrOnPrimaryFillBrush" />
             <StaticResource x:Key="AccentButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrush" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrushPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="AccentButtonBorderBrushPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrush" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrushPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="AccentButtonBorderBrushPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="AccentButtonBorderBrushDisabled" ResourceKey="KrBorderBrush" />
 
             <!-- 文本、密码、数字与搜索框 -->
@@ -471,7 +483,7 @@
 
             <!-- 下拉框与弹出列表 -->
             <StaticResource x:Key="ComboBoxBackground" ResourceKey="KrSurfaceInputBrush" />
-            <StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="KrSurfaceSecondaryBrush" />
+            <StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="KrSurfaceInputBrush" />
             <StaticResource x:Key="ComboBoxBackgroundPressed" ResourceKey="KrBorderBrush" />
             <StaticResource x:Key="ComboBoxBackgroundDisabled" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="ComboBoxBorderBrush" ResourceKey="KrControlBorderBrush" />
@@ -499,13 +511,13 @@
             <StaticResource x:Key="ComboBoxItemBackgroundSelectedPressed" ResourceKey="KrSurfaceSecondaryBrush" />
 
             <!-- 复选框、单选与开关 -->
-            <StaticResource x:Key="ToggleSwitchFillOn" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchFillOnPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="ToggleSwitchFillOnPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOn" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOnPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="ToggleSwitchFillOnPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="ToggleSwitchFillOnDisabled" ResourceKey="KrBorderBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOn" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOnPointerOver" ResourceKey="KrPrimaryHoverBrush" />
-            <StaticResource x:Key="ToggleSwitchStrokeOnPressed" ResourceKey="KrPrimaryPressedBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOn" ResourceKey="KrPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOnPointerOver" ResourceKey="KrPrimaryFillHoverBrush" />
+            <StaticResource x:Key="ToggleSwitchStrokeOnPressed" ResourceKey="KrPrimaryFillPressedBrush" />
             <StaticResource x:Key="ToggleSwitchStrokeOnDisabled" ResourceKey="KrBorderBrush" />
             <StaticResource x:Key="RadioButtonOuterEllipseCheckedFill" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="RadioButtonOuterEllipseCheckedFillPointerOver" ResourceKey="KrPrimaryHoverBrush" />
@@ -531,9 +543,9 @@
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePointerOver" ResourceKey="KrPrimaryHoverBrush" />
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePressed" ResourceKey="KrPrimaryPressedBrush" />
             <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminateDisabled" ResourceKey="KrBorderBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOn" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOnPointerOver" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="ToggleSwitchKnobFillOnPressed" ResourceKey="KrOnPrimaryBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOn" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOnPointerOver" ResourceKey="KrOnPrimaryFillBrush" />
+            <StaticResource x:Key="ToggleSwitchKnobFillOnPressed" ResourceKey="KrOnPrimaryFillBrush" />
             <StaticResource x:Key="ToggleSwitchKnobFillOnDisabled" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="RadioButtonCheckGlyphFill" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="RadioButtonCheckGlyphFillPointerOver" ResourceKey="KrOnPrimaryBrush" />
@@ -627,6 +639,12 @@
             <SolidColorBrush x:Key="KrPrimaryBrush" Color="{ThemeResource SystemColorHighlightColor}" />
             <StaticResource x:Key="KrOnPrimaryColor" ResourceKey="SystemColorHighlightTextColor" />
             <SolidColorBrush x:Key="KrOnPrimaryBrush" Color="{ThemeResource SystemColorHighlightTextColor}" />
+            <StaticResource x:Key="KrPrimaryFillColor" ResourceKey="SystemColorHighlightColor" />
+            <SolidColorBrush x:Key="KrPrimaryFillBrush" Color="{ThemeResource SystemColorHighlightColor}" />
+            <SolidColorBrush x:Key="KrPrimaryFillHoverBrush" Color="{ThemeResource SystemColorHighlightColor}" />
+            <SolidColorBrush x:Key="KrPrimaryFillPressedBrush" Color="{ThemeResource SystemColorHighlightColor}" />
+            <StaticResource x:Key="KrOnPrimaryFillColor" ResourceKey="SystemColorHighlightTextColor" />
+            <SolidColorBrush x:Key="KrOnPrimaryFillBrush" Color="{ThemeResource SystemColorHighlightTextColor}" />
             <StaticResource x:Key="KrSurfaceColor" ResourceKey="SystemColorWindowColor" />
             <SolidColorBrush x:Key="KrSurfaceBrush" Color="{ThemeResource SystemColorWindowColor}" />
             <StaticResource x:Key="KrOnSurfaceColor" ResourceKey="SystemColorWindowTextColor" />
@@ -760,6 +778,11 @@
         <Setter Property="LineHeight" Value="18" />
         <Setter Property="FontWeight" Value="Medium" />
     </Style>
+    <Style x:Key="KrSecondaryTextStyle" TargetType="TextBlock" BasedOn="{StaticResource KrLabelStyle}">
+        <Setter Property="FontWeight" Value="Normal" />
+        <Setter Property="Foreground" Value="{ThemeResource KrTextSecondaryBrush}" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
     <Style x:Key="KrLabelSmStyle" TargetType="TextBlock" BasedOn="{StaticResource KrTextStyle}">
         <Setter Property="FontSize" Value="{StaticResource KrLabelSmFontSize}" />
         <Setter Property="LineHeight" Value="16" />
@@ -813,6 +836,32 @@
     <Style x:Key="KrCompactButtonStyle" TargetType="Button" BasedOn="{StaticResource KrButtonStyle}">
         <Setter Property="MinHeight" Value="{StaticResource KrControlCompact}" />
         <Setter Property="Padding" Value="{StaticResource KrCompactButtonPadding}" />
+    </Style>
+    <!-- 工具栏里没有边框的按钮，带文字 -->
+    <Style x:Key="KrToolbarButtonStyle" TargetType="Button" BasedOn="{StaticResource KrButtonStyle}">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="MinHeight" Value="0" />
+        <Setter Property="Height" Value="{StaticResource KrSpace8}" />
+        <Setter Property="Padding" Value="8,0" />
+        <Setter Property="FontWeight" Value="Normal" />
+        <Setter Property="CornerRadius" Value="{StaticResource KrRadiusSm}" />
+    </Style>
+    <!-- 工具栏里只有图标的按钮，32 x 32；名称写在 ToolTip 和 AutomationProperties.Name 里 -->
+    <Style x:Key="KrToolbarIconButtonStyle" TargetType="Button" BasedOn="{StaticResource KrToolbarButtonStyle}">
+        <Setter Property="Width" Value="{StaticResource KrSpace8}" />
+        <Setter Property="Padding" Value="0" />
+    </Style>
+    <!-- 一行里靠右的次要文字按钮 -->
+    <Style x:Key="KrRowTextButtonStyle" TargetType="Button" BasedOn="{StaticResource KrToolbarButtonStyle}">
+        <Setter Property="Height" Value="{StaticResource KrControlCompact}" />
+        <Setter Property="Padding" Value="6,0" />
+        <Setter Property="Foreground" Value="{ThemeResource KrTextSecondaryBrush}" />
+    </Style>
+    <!-- 等宽分段筛选的一格，放进各列等宽的 Grid -->
+    <Style x:Key="KrSegmentButtonStyle" TargetType="Button" BasedOn="{StaticResource KrToolbarButtonStyle}">
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+        <Setter Property="CornerRadius" Value="0" />
     </Style>
     <Style TargetType="TextBox" BasedOn="{StaticResource DefaultTextBoxStyle}">
         <Setter Property="UseSystemFocusVisuals" Value="True" />
@@ -918,6 +967,34 @@
         <Setter Property="CornerRadius" Value="{StaticResource KrRadiusMd}" />
         <Setter Property="Padding" Value="{StaticResource KrCardPadding}" />
     </Style>
+    <!-- 平铺行：没有卡片外框，每行下面一条分隔线 -->
+    <Style x:Key="KrFlushRowStyle" TargetType="Grid">
+        <Setter Property="MinHeight" Value="{StaticResource KrSpace10}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource KrDividerBrush}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
+    <!-- 设置行：左边名称和说明，右边控件 -->
+    <Style x:Key="KrSettingsRowStyle" TargetType="Grid">
+        <Setter Property="Padding" Value="0,10,0,10" />
+        <Setter Property="ColumnSpacing" Value="{StaticResource KrSpace4}" />
+        <Setter Property="MinHeight" Value="{StaticResource KrSpace12}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource KrDividerBrush}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
+    <!-- 一组设置上面的小字标题，里面放 KrCaptionStyle 的文字 -->
+    <Style x:Key="KrGroupHeaderStyle" TargetType="Border">
+        <Setter Property="Padding" Value="0,20,0,6" />
+        <Setter Property="BorderBrush" Value="{ThemeResource KrDividerBrush}" />
+        <Setter Property="BorderThickness" Value="0,0,0,1" />
+    </Style>
+    <!-- 附件、文件这类小标签 -->
+    <Style x:Key="KrChipStyle" TargetType="Border">
+        <Setter Property="Background" Value="{ThemeResource KrSurfaceElevatedBrush}" />
+        <Setter Property="BorderBrush" Value="{ThemeResource KrBorderBrush}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="{StaticResource KrRadiusSm}" />
+        <Setter Property="Padding" Value="10,4,4,4" />
+    </Style>
     <Style x:Key="KrEmptyStateStyle" TargetType="StackPanel">
         <Setter Property="Padding" Value="{StaticResource KrEmptyPadding}" />
         <Setter Property="Spacing" Value="{StaticResource KrSpace3}" />
@@ -980,7 +1057,7 @@
                                     <VisualState.Setters><Setter Target="Presenter.Opacity" Value="0.9" /></VisualState.Setters>
                                 </VisualState>
                                 <VisualState x:Name="Pressed">
-                                    <VisualState.Setters><Setter Target="Presenter.Opacity" Value="0.8" /></VisualState.Setters>
+                                    <VisualState.Setters><Setter Target="Presenter.Opacity" Value="0.9" /></VisualState.Setters>
                                 </VisualState>
                                 <VisualState x:Name="Disabled">
                                     <VisualState.Setters>
