@@ -55,14 +55,14 @@
   color-scheme: light;
   --kr-color-primary: var(--kr-brand-ink);
   --kr-color-on-primary: var(--kr-brand-paper);
-  --kr-color-surface: var(--kr-brand-paper);
+  --kr-color-surface: #f3f4f6;
   --kr-color-on-surface: var(--kr-brand-ink);
   --kr-color-surface-elevated: #ffffff;
-  --kr-color-surface-secondary: #ebe9e2;
+  --kr-color-surface-secondary: #e7e9ec;
   --kr-color-surface-input: #ffffff;
   --kr-color-text-secondary: #5c5f5a;
-  --kr-color-border: #d8d6ce;
-  --kr-color-divider: #e5e3dc;
+  --kr-color-border: #d3d6da;
+  --kr-color-divider: #e1e3e7;
   --kr-color-control-border: #797c74;
 
   --kr-color-success-bg: #eaf4ec;
