@@ -89,6 +89,7 @@ Write the name as "Keepraw" in running text.
 ## Web design system
 
 Keepraw web projects share a light and dark theme, Chinese typography and CSS for 14 common interface components. The guide includes HTML and React examples. Open the gallery in a browser to try the components locally. [Integration guide](design-system/README.md) · [Component gallery](design-system/gallery.html)
+Windows desktop projects can use the [WinUI 3 design system](design-system/winui/README.md).
 
 ## Files
 

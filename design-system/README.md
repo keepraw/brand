@@ -1,6 +1,7 @@
 # Keepraw Web 设计规范
 
 Keepraw-Ledger、Keepraw Credit Card、Hostloc Archive 和 Loon VPS Cleaner 共用这套颜色、中文排版和组件样式。各项目按自己的任务组织导航和页面。Keepraw Fly 的航空视觉规范单独维护。[Fly 品牌规范](../products/fly/README.md)
+Windows 桌面项目可接入同一套[WinUI 3 设计规范](winui/README.md)。
 
 在本地仓库中用浏览器打开 `design-system/gallery.html`，右上角「外观」可以切换主题。试着筛选记录、选择表格行或打开确认框，即可查看组件的实际状态。画廊使用仓库内的 CSS 和正式 SVG，可以离线打开。[组件画廊](gallery.html)
 
