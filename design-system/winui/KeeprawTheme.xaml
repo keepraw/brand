@@ -64,7 +64,6 @@
             <StaticResource x:Key="SystemAccentColorDark1" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorDark2" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorDark3" ResourceKey="KrPrimaryColor" />
-            <StaticResource x:Key="TextOnAccentFillColorSelectedText" ResourceKey="KrOnPrimaryColor" />
 
             <!-- 页面、文字与焦点 -->
             <StaticResource x:Key="ApplicationPageBackgroundThemeBrush" ResourceKey="KrSurfaceBrush" />
@@ -112,7 +111,6 @@
             <StaticResource x:Key="ProgressBarBackground" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorPrimaryBrush" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorSecondaryBrush" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="TextOnAccentFillColorSelectedTextBrush" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorDisabledBrush" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="AccentTextFillColorDisabledBrush" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="HyperlinkButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />
@@ -366,7 +364,6 @@
             <StaticResource x:Key="SystemAccentColorDark1" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorDark2" ResourceKey="KrPrimaryColor" />
             <StaticResource x:Key="SystemAccentColorDark3" ResourceKey="KrPrimaryColor" />
-            <StaticResource x:Key="TextOnAccentFillColorSelectedText" ResourceKey="KrOnPrimaryColor" />
 
             <!-- 页面、文字与焦点 -->
             <StaticResource x:Key="ApplicationPageBackgroundThemeBrush" ResourceKey="KrSurfaceBrush" />
@@ -393,7 +390,8 @@
             <StaticResource x:Key="AccentTextFillColorPrimaryBrush" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="SystemControlHighlightAccentBrush" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="AccentFillColorSelectedTextBackgroundBrush" ResourceKey="KrPrimaryBrush" />
-            <StaticResource x:Key="TextControlSelectionHighlightColor" ResourceKey="KrPrimaryBrush" />
+            <!-- WinUI draws selected editable text in white. Use the Web secondary neutral for contrast. -->
+            <SolidColorBrush x:Key="TextControlSelectionHighlightColor" Color="#5c5f5a" />
             <StaticResource x:Key="TextSelectionHighlightColorThemeBrush" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="ProgressBarForeground" ResourceKey="KrPrimaryBrush" />
             <StaticResource x:Key="ProgressRingForegroundThemeBrush" ResourceKey="KrPrimaryBrush" />
@@ -414,7 +412,6 @@
             <StaticResource x:Key="ProgressBarBackground" ResourceKey="KrSurfaceSecondaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorPrimaryBrush" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorSecondaryBrush" ResourceKey="KrOnPrimaryBrush" />
-            <StaticResource x:Key="TextOnAccentFillColorSelectedTextBrush" ResourceKey="KrOnPrimaryBrush" />
             <StaticResource x:Key="TextOnAccentFillColorDisabledBrush" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="AccentTextFillColorDisabledBrush" ResourceKey="KrTextSecondaryBrush" />
             <StaticResource x:Key="HyperlinkButtonForegroundDisabled" ResourceKey="KrTextSecondaryBrush" />

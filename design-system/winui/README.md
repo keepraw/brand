@@ -141,15 +141,16 @@ Windows 桌面项目与网页版共用纸面底色、墨色主要操作、五组
 | 浮层、命令栏与对话框 | `FlyoutPresenterBackground`、`ToolTipBackgroundBrush`、`MenuFlyoutPresenterBackground`、`CommandBarOverflowPresenterBackground`、`CommandBarBackgroundOpen`、`ContentDialogBackground`、`CommandBarBackground`、`ContentDialogTopOverlay`、`ToolTipForegroundBrush`、`MenuFlyoutItemForeground`、`ContentDialogForeground`、`ToolTipBorderBrush`、`FlyoutBorderThemeBrush`、`MenuFlyoutPresenterBorderBrush`、`CommandBarOverflowPresenterBorderBrush`、`ContentDialogBorderBrush`、`AppBarSeparatorForeground`、`MenuFlyoutSeparatorBackground`、`ContentDialogSeparatorBorderBrush` |
 | 状态提示 | `InfoBarBorderBrush`、`InfoBarSuccessSeverityBackgroundBrush`、`InfoBarSuccessSeverityIconForeground`、`InfoBarSuccessSeverityIconBackground`、`InfoBarWarningSeverityBackgroundBrush`、`InfoBarWarningSeverityIconForeground`、`InfoBarWarningSeverityIconBackground`、`InfoBarErrorSeverityBackgroundBrush`、`InfoBarErrorSeverityIconForeground`、`InfoBarErrorSeverityIconBackground`、`InfoBarInformationalSeverityBackgroundBrush`、`InfoBarInformationalSeverityIconForeground`、`InfoBarInformationalSeverityIconBackground` |
 | 系统强调色阶 | `SystemAccentColor{∅, Light1, Light2, Light3, Dark1, Dark2, Dark3}` |
-| 输入框选中文字 | `TextOnAccentFillColorSelectedText`、`TextOnAccentFillColorSelectedTextBrush` |
 | 默认字体和尺寸 | `ContentControlThemeFontFamily`、`ControlContentThemeFontSize`、`ControlCornerRadius`、`OverlayCornerRadius`、`TextControlThemeMinHeight`、`ComboBoxMinHeight`、`ComboBoxBorderThemeThickness` |
 | 组合输入框的键盘焦点 | 数字框模板中的 `InputBox` 引用 `NumberBoxTextBoxStyle`。`AutoSuggestBox.TextBoxStyle` 使用继承自 `AutoSuggestBoxTextBoxStyle` 的 `KrAutoSuggestBoxTextBoxStyle`。 |
 
 控件模板沿用 Windows 的输入、选择和键盘交互。危险按钮单独定义按下、悬停和禁用状态。`InfoBar` 的 `SeverityLevels` 同步切换图标、背景及正文。键盘焦点使用 2px 外框并留 2px 间隔，列表、组合输入和浮层的焦点位置受各自的内部模板和裁剪区域影响。
 
+WinUI 的原生编辑器将选中文字绘成白色。深色主题的 `TextControlSelectionHighlightColor` 采用网页版的中性灰 `#5C5F5A`，让反白数字和文字都清楚。高对比度下，文字选区使用 Windows 的配色。
+
 ## 构建和运行画廊
 
-在 Windows x64 上安装 .NET 9 SDK 和 Windows App Runtime 1.8 x64。Native AOT 发布还需要 Visual Studio C++ x64 构建工具及 Windows SDK。在本目录打开 PowerShell。
+画廊面向 .NET 9、Windows x64，固定使用 Windows App SDK `1.8.251106002`。实测环境为 Windows 11、.NET SDK `9.0.321`。调试运行需要 Windows App Runtime 1.8 x64；Native AOT 自包含发布还需要 Visual Studio C++ x64 构建工具和 Windows SDK。在本目录打开 PowerShell。
 
 ```powershell
 cd gallery
